@@ -1,0 +1,23 @@
+{
+  "slug": "cyber-monday-2026",
+  "ig_handle": "grupongp_",
+  "ig_user_id": "17841411183550100",
+  "format": "carousel",
+  "scheduled_at": "2026-12-03T12:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira (seq. 922)",
+  "reviewed_by": "Produtora (seq. 920), capa no padrao de noticia",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    { "order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/01.jpg", "sha256": "f395860b916d2da8987c902673f9be1be650cb6eb590663b5f81e6dad4b1dfec" },
+    { "order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/02.jpg", "sha256": "13ffa7172d8d0a6699ab5d00368805953e37ec391d510739f0a4353709adb928" },
+    { "order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/03.jpg", "sha256": "75cefcca7ad7f87eb7ac2a51552fd3da923ead4b7a1e4e5e299ab869a38ad2a7" },
+    { "order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/04.jpg", "sha256": "fcedde26d876143a968194644184d841ff33945dd7084f3c65b8f9aaf0eb6f59" },
+    { "order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/05.jpg", "sha256": "5eb8f418437eda41a877e4abc3f6970413658ad400d9b9548da2e0016de671a3" },
+    { "order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/cyber-monday-2026/06.jpg", "sha256": "f58925e7af70085dccfd35cb7ab2b087714c3319ad4c41bf2d68fdd910483713" }
+  ]
+}
