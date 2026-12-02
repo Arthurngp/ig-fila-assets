@@ -1,0 +1,23 @@
+{
+  "slug": "irl-meta-app",
+  "ig_handle": "grupongp_",
+  "ig_user_id": "17841411183550100",
+  "format": "carousel",
+  "scheduled_at": "2026-12-03T18:30:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira (seq. 871)",
+  "reviewed_by": "Nina (CMO, seq. 818)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    { "order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/01.jpg", "sha256": "68f2d70de0d56f7dea8e9ea41f6b23a0ed840ea7872eebc6490270c82bfaab85" },
+    { "order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/02.jpg", "sha256": "130bfb793aae8e49a52ee6837caead781807ecfd08f3a4da3dc0f85f1edc3488" },
+    { "order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/03.jpg", "sha256": "416f25040e61527ad4f6229eeb69a5e7586292acb671d39b9145890e6235f77b" },
+    { "order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/04.jpg", "sha256": "d0bc07d37fb793582b6c2c6fab414d43cc2a45d40594e9e90be9903754bba179" },
+    { "order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/05.jpg", "sha256": "83cfe59ab8beb47395ce91c51527e79dd4ebd2c340d61bb58d7cbc435f75bcb7" },
+    { "order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/grupongp/irl-meta-app/06.jpg", "sha256": "f68fed28f5a80f50e1add74532c90eb53507b213aaaa957a27a0efcc1a87e3a5" }
+  ]
+}
