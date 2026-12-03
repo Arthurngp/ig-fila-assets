@@ -1,0 +1,11 @@
+Oito das maiores empresas de tecnologia do mundo se uniram por um motivo: proteger a internet do computador quântico. 🔐
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle assinaram um comunicado conjunto defendendo a migração para a criptografia pós-quântica o mais rápido possível, apoiando a orientação do governo americano (padrões do NIST).
+
+O que é criptografia pós-quântica? Um conjunto de algoritmos feitos pra proteger dados contra ataques de computadores quânticos avançados, rodando nos computadores tradicionais que já usamos hoje. Em resumo: a criptografia que protege seus dados agora pode não ser suficiente amanhã.
+
+E tem um detalhe que chama atenção: quem está soando o alerta são as próprias empresas que constroem a inteligência artificial de ponta. Na AmplaSoft a gente acompanha de perto pra traduzir essas mudanças em tecnologia segura pro seu negócio.
+
+Fonte: X / @AnthropicAI (comunicado conjunto das empresas).
+
+#tecnologia #segurançadigital #criptografia #computaçãoquântica #inteligenciaartificial #cibersegurança #inovação #amplasoft
