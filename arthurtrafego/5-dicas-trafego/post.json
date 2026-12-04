@@ -1,0 +1,24 @@
+{
+  "slug": "5-dicas-trafego",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "carousel",
+  "scheduled_at": "2026-12-04T16:12:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira (seq. 1173)",
+  "reviewed_by": "Nina (CMO)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    { "order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/01.jpg", "sha256": "18f7e32528c1b07a570ebdfdb427c9a09a41168f8b474e4b58c74f045dc136d2" },
+    { "order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/02.jpg", "sha256": "068f0b497c1c27bf246a46773ea0b2ef6e9b2f13ea40ba84f7fa3b372f815900" },
+    { "order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/03.jpg", "sha256": "43195c3f5b993ce73d64cdc7ff3de32c14862bd58764853f81c72b6bade21abf" },
+    { "order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/04.jpg", "sha256": "4605316553dc330c3ed25f8e85388f868bff664b847cf4ad65843d2c5864721b" },
+    { "order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/05.jpg", "sha256": "5ac419fc204dce23c1b93d3708b47d48de974b56fb97ed82b416689a7df3386c" },
+    { "order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/06.jpg", "sha256": "367e3696a19bb72aea82fe774090153df8b357747554bebd5773a3cd1c7efd1b" },
+    { "order": 7, "file": "07.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-dicas-trafego/07.jpg", "sha256": "5b3771f48fcc63e4f45e55256b25489c0d9b8b51f0093dc8376a88eccae9ac9a" }
+  ]
+}
