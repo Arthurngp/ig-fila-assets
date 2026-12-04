@@ -1,0 +1,18 @@
+{
+  "slug": "meu-sobrinho-300",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "single",
+  "scheduled_at": "2026-12-05T09:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Produtora de conteudo (copy)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    {"order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-sobrinho-300/01.jpg", "sha256": "3bf97737d128307368721569f7378f6d770a1c62b388e4f28ebc1d5320bb631d"}
+  ]
+}
