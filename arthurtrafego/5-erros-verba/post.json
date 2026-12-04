@@ -1,0 +1,24 @@
+{
+  "slug": "5-erros-verba",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "carousel",
+  "scheduled_at": "2026-12-07T19:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira (seq. 1216)",
+  "reviewed_by": "Nina (CMO)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    { "order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/01.jpg", "sha256": "abc3e289a537075a8fd8999a40ff2e9a5a447c1e24624bf4409e8a1a9e5f63cb" },
+    { "order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/02.jpg", "sha256": "f51977e4087ecdd392eab29298dca561fe01820d87859fd1cfa811a4d10b862f" },
+    { "order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/03.jpg", "sha256": "90db49fc6e6eba98e979135c0951d6b2c45c863bfb32ab63c4414ed4d68beee4" },
+    { "order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/04.jpg", "sha256": "df9ce0fbbf52132af93c7598e9914dbdb94aad12251f024f1db7167e80357663" },
+    { "order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/05.jpg", "sha256": "6e9a6de149a841f883a116d735b2a46e24cefdeb9e4f0ef3efda419b7c0bb0f0" },
+    { "order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/06.jpg", "sha256": "0724991819a41b2275274db1274f4efa674216e258ca94308425a6cc3488187c" },
+    { "order": 7, "file": "07.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/5-erros-verba/07.jpg", "sha256": "8b28e890b4749bb0f90cadd07c71ddb39e5683f66640325c3c39dd7ddfadd254" }
+  ]
+}
