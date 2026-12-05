@@ -1,0 +1,83 @@
+{
+  "slug": "meu-cliente-carrossel",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "carousel",
+  "scheduled_at": "2026-12-05T18:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Produtora de conteudo (arte/copy)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    {
+      "order": 1,
+      "file": "01.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/01.jpg",
+      "sha256": "3bf97737d128307368721569f7378f6d770a1c62b388e4f28ebc1d5320bb631d"
+    },
+    {
+      "order": 2,
+      "file": "02.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/02.jpg",
+      "sha256": "4d389eeeb4d2822ab3ed533f3db60d478d26c33a73a3b3bbfdb209ea01f5ec7c"
+    },
+    {
+      "order": 3,
+      "file": "03.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/03.jpg",
+      "sha256": "86ed111f9a9f1c38627f0ef6930a9ac3a52fea2b029b24c34be8bd8f48a8b223"
+    },
+    {
+      "order": 4,
+      "file": "04.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/04.jpg",
+      "sha256": "2ca941404f324336d40a024314fc2df9ce82cd21ddd6c5cbf4efd55e8a0dd515"
+    },
+    {
+      "order": 5,
+      "file": "05.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/05.jpg",
+      "sha256": "72c39afca40d2f24c37f12ac3de1e054c3221acc0ce7b9d98fdfbd85ee8f3707"
+    },
+    {
+      "order": 6,
+      "file": "06.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/06.jpg",
+      "sha256": "66ba5a549c0d37c42a2a9e5834e8b55fb5a0f0cad6e29fdd5b0612672bd578fd"
+    },
+    {
+      "order": 7,
+      "file": "07.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/07.jpg",
+      "sha256": "c600fc36d01ed5af4555bcf5a0fdc811f3f72df79c2fb85e2dc916c396641b30"
+    },
+    {
+      "order": 8,
+      "file": "08.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/08.jpg",
+      "sha256": "e25758c2e7a6c8be9797d05215309a83888b052e4bab5ae2a4ea61e3ad98e671"
+    },
+    {
+      "order": 9,
+      "file": "09.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/09.jpg",
+      "sha256": "576ae0ec85f0ff6292699e5f331a1d47dcce2406a13107e63dde5d9721bb7216"
+    },
+    {
+      "order": 10,
+      "file": "10.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/10.jpg",
+      "sha256": "4eea26fbca315bdbafafc02dd0805446c7288c50ce405929f7195bf7954223d5"
+    },
+    {
+      "order": 11,
+      "file": "11.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/meu-cliente-carrossel/11.jpg",
+      "sha256": "ebd5144b36d257a196404e7cc40b61c7c787f8527e3f60d4474aed58463df479"
+    }
+  ]
+}
