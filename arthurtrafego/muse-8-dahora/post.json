@@ -1,0 +1,79 @@
+{
+  "slug": "muse-8-dahora",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "carousel",
+  "scheduled_at": "2026-12-05T10:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Produtora de conteudo (copy/arte)",
+  "pending": [],
+  "collaborators": [
+    "amplasoft"
+  ],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "assets": [
+    {
+      "order": 1,
+      "file": "01.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/01.jpg",
+      "sha256": "dad74d698b8adc13e6f47a359b53c39f5f9fb57b00201e0fb6b6e96a02267558"
+    },
+    {
+      "order": 2,
+      "file": "02.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/02.jpg",
+      "sha256": "2fdb67051c1994048a22db8d54b5a1665f7e20b3ce846e27ed7a8d5bb35570b8"
+    },
+    {
+      "order": 3,
+      "file": "03.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/03.jpg",
+      "sha256": "d24575faf55d8eec3bd893801798b998a281b704324fdc852f6ab08a0e66de13"
+    },
+    {
+      "order": 4,
+      "file": "04.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/04.jpg",
+      "sha256": "81dc901f11e31a83f44a9e9a19433074cd6560f2eb27b72b3f4fcc3c0976de1d"
+    },
+    {
+      "order": 5,
+      "file": "05.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/05.jpg",
+      "sha256": "3e2a647b76dd61315fafc9bb5c766b1fae1e04cf6bc203833d622eb49c70234a"
+    },
+    {
+      "order": 6,
+      "file": "06.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/06.jpg",
+      "sha256": "b16e243b2f82509304544cc5fef7813debabf8215521b4b7e57600768ff977e0"
+    },
+    {
+      "order": 7,
+      "file": "07.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/07.jpg",
+      "sha256": "8e6d8ed5b82d3239277a7bf601bb07813b35e461572241fc432317442ea030e8"
+    },
+    {
+      "order": 8,
+      "file": "08.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/08.jpg",
+      "sha256": "a376bbc3622369c7512b1f10e4d4651d19671bfe458aae67413350b3277bb282"
+    },
+    {
+      "order": 9,
+      "file": "09.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/09.jpg",
+      "sha256": "f0abec788e42bc1f0c76e40cd06fee895365078d37fa7343b77c606a26a5aa7f"
+    },
+    {
+      "order": 10,
+      "file": "10.jpg",
+      "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/muse-8-dahora/10.jpg",
+      "sha256": "47eb23891d22acb36cbf2e6081d86bcb543965e1bae72c3a9ad09c4a96a6d2ea"
+    }
+  ]
+}
