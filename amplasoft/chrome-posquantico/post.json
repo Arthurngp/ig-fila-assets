@@ -1,0 +1,25 @@
+{
+  "slug": "chrome-posquantico",
+  "ig_handle": "amplasoft",
+  "ig_user_id": "17841400964988607",
+  "format": "carousel",
+  "scheduled_at": "2026-12-07T09:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Dora (producao), Nina (CMO fluxo)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "notes": "Capa com marca Chrome/Google aprovada expressamente pelo Arthur (uso de marca de terceiro em post editorial, decisao do dono). Carrossel 7 cards, noticia pos-quantica.",
+  "assets": [
+    {"order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/01.jpg"},
+    {"order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/02.jpg"},
+    {"order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/03.jpg"},
+    {"order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/04.jpg"},
+    {"order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/05.jpg"},
+    {"order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/06.jpg"},
+    {"order": 7, "file": "07.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/chrome-posquantico/07.jpg"}
+  ]
+}

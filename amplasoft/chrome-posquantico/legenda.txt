@@ -1,0 +1,11 @@
+O Google anunciou: a partir de 15 de março de 2027, o Chrome vai deixar de confiar no certificado de segurança de muitos sites. Na prática, quem tiver um certificado emitido por uma autoridade que usa a chave antiga (ECDSA P-256) vai ver o cadeado sumir e, no lugar, uma tela cheia de alerta de "site não seguro".
+
+E o detalhe que pega: não é falha no seu site. É o mundo se preparando pra era dos computadores quânticos, e o Google puxou a data pra frente. Pra quem tem empresa, isso é sério: site é vitrine, checkout e captação de lead. Um aviso de "não seguro" derruba a confiança e a venda na hora.
+
+A boa notícia é que dá pra resolver com antecedência: verificar a cadeia do certificado, trocar por uma autoridade compatível, migrar as chaves do servidor e ativar a proteção pós-quântica. É disso que a AmplaSoft cuida: a gente mantém a tecnologia do seu negócio atualizada e segura, sem você precisar entender de criptografia.
+
+Comenta SEGURANÇA que a gente te explica como deixar seu sistema pronto. AmplaSoft, uma empresa do Grupo NGP.
+
+Fonte: blog do Chrome Security Team (Google), 03/12/2026.
+
+#seguranca #tecnologia #criptografia #posquantico #chrome #gestao #empreendedorismo #amplasoft
