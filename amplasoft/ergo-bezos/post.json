@@ -1,0 +1,24 @@
+{
+  "slug": "ergo-bezos",
+  "ig_handle": "amplasoft",
+  "ig_user_id": "17841400964988607",
+  "format": "carousel",
+  "scheduled_at": "2026-12-08T09:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Dora (producao), Nina (CMO fluxo)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "notes": "Capa com foto do Bezos (meme/IA, usada a pedido do Arthur sem alteracao) + head aprovada. Card 3 usa grafico/benchmark interno da Amazon (FMR-Bench, autoavaliado), creditado como placar da Amazon. Slot 08/12 09h sugerido pelo Pablo, a confirmar com Arthur.",
+  "assets": [
+    {"order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/01.jpg"},
+    {"order": 2, "file": "02.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/02.jpg"},
+    {"order": 3, "file": "03.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/03.jpg"},
+    {"order": 4, "file": "04.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/04.jpg"},
+    {"order": 5, "file": "05.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/05.jpg"},
+    {"order": 6, "file": "06.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/amplasoft/ergo-bezos/06.jpg"}
+  ]
+}

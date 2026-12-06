@@ -1,0 +1,13 @@
+A Amazon ficou anos de fora da guerra dos modelos de IA, só assistindo. Aí, numa terça (01/12), o Jeff Bezos chegou, botou o Ergo na mesa e mandou medir.
+
+O Ergo é o novo modelo de IA aberto da Amazon: 1,1 trilhão de parâmetros, feito pra engenharia de software, rodando nos chips Trainium da casa a até 2.200 tokens por segundo. Aberto quer dizer que dá pra adaptar, fazer fine-tuning e colocar nos seus próprios produtos.
+
+No benchmark da própria Amazon, ele lidera os modelos de pesos abertos. Em testes públicos a disputa é mais acirrada, mas o recado é claro: IA de ponta deixou de ser exclusividade de gigante. O jogo agora é quem usa melhor, não quem tem o maior.
+
+É esse o terreno onde a AmplaSoft joga: colocar IA de verdade trabalhando dentro do seu negócio, do primeiro agente à operação inteira.
+
+AmplaSoft, uma empresa do Grupo NGP.
+
+Fonte: Amazon (AWS re:Invent, 01/12/2026).
+
+#inteligenciaartificial #IA #amazon #bezos #tecnologia #inovacao #amplasoft
