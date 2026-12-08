@@ -1,0 +1,19 @@
+{
+  "slug": "frase-claude",
+  "ig_handle": "arthurtrafego",
+  "ig_user_id": "17841400537352133",
+  "format": "single",
+  "scheduled_at": "2026-12-08T00:00:00-03:00",
+  "timezone": "America/Recife",
+  "approved": true,
+  "approved_by": "Arthur de Oliveira",
+  "reviewed_by": "Dora (producao)",
+  "pending": [],
+  "collaborators": [],
+  "publisher": "Pablo (agent-ab13b423)",
+  "caption_file": "legenda.txt",
+  "notes": "Card de citacao, template fixo de frase @arthurtrafego. Texto: 'Foi voce ou o Claude que fez tudo isso? Eu e ele, somos uma equipe.' Mencao a produto de terceiro (Claude) so em texto, sem logo. Publicado a pedido direto do Arthur.",
+  "assets": [
+    {"order": 1, "file": "01.jpg", "url": "https://raw.githubusercontent.com/Arthurngp/ig-fila-assets/main/arthurtrafego/frase-claude/01.jpg"}
+  ]
+}
